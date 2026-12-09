@@ -1,4 +1,5 @@
-import { and, asc, eq, inArray } from "drizzle-orm";
+import { and, asc, eq, inArray, notInArray } from "drizzle-orm";
+import liveCatalog from "@/data/live-catalog.json";
 import { db } from "@/db";
 import { aiModels, aiTools, catalogMeta } from "@/db/schema";
 import { CATEGORIES, type AiTool, type ToolCategory } from "@/data/ai-tools";
@@ -16,6 +17,25 @@ export const MODEL_TYPE_IDS = ["text", "code", "image", "video", "multimodal"] a
 const SEED_KEY = "ainawyin.catalog.seeded.v1";
 // Bổ sung mục "Tạo nhạc, công cụ AI" và ưu/nhược điểm cho dữ liệu đã tạo ở phiên bản trước.
 const SEED_MUSIC_KEY = "ainawyin.catalog.seeded.music-v2";
+const SEED_LIVE_KEY = "ainawyin.catalog.synced-live-v3";
+
+type LiveTool = {
+  slug: string;
+  name: string;
+  developer: string;
+  url: string;
+  description: string;
+  freeTier: string;
+  note?: string;
+  tags?: string[];
+  pros?: string[];
+  cons?: string[];
+  pricing: string;
+  noSignup?: boolean;
+  featured?: boolean;
+  iconDomain?: string;
+};
+const LIVE_CATALOG = liveCatalog as { category: string; tools: LiveTool[] }[];
 
 let seedPromise: Promise<void> | null = null;
 
@@ -145,6 +165,48 @@ async function seedCatalog() {
       .values({ key: SEED_MUSIC_KEY, value: new Date().toISOString() })
       .onConflictDoNothing();
   }
+
+  const [liveMarker] = await db
+    .select({ key: catalogMeta.key })
+    .from(catalogMeta)
+    .where(eq(catalogMeta.key, SEED_LIVE_KEY));
+  if (!liveMarker) await syncLiveCatalog();
+}
+
+/** Đồng bộ danh sách công cụ theo đúng bố cục và thứ tự của ainawyin.netlify.app. */
+async function syncLiveCatalog() {
+  const values: ToolInsert[] = LIVE_CATALOG.flatMap(({ category, tools }) => {
+    const order = CATEGORIES.find((item) => item.id === category)?.order ?? 9;
+    return tools.map((tool, index) => ({
+      slug: tool.slug,
+      name: tool.name,
+      developer: tool.developer,
+      category,
+      url: tool.url,
+      description: tool.description,
+      freeTier: tool.freeTier,
+      note: tool.note ?? "",
+      tags: tool.tags ?? [],
+      pros: tool.pros ?? [],
+      cons: tool.cons ?? [],
+      pricing: tool.pricing,
+      noSignup: tool.noSignup ?? false,
+      featured: tool.featured ?? false,
+      iconDomain: tool.iconDomain ?? null,
+      sortOrder: order * 1000 + index,
+    }));
+  });
+
+  const liveSlugs = values.map((tool) => tool.slug);
+  await db.delete(aiTools).where(notInArray(aiTools.slug, liveSlugs));
+  for (const tool of values) {
+    const { slug: _slug, ...fields } = tool;
+    await db
+      .insert(aiTools)
+      .values(tool)
+      .onConflictDoUpdate({ target: aiTools.slug, set: { ...fields, updatedAt: new Date() } });
+  }
+  await db.insert(catalogMeta).values({ key: SEED_LIVE_KEY, value: new Date().toISOString() }).onConflictDoNothing();
 }
 
 export async function getCatalogTools(): Promise<CatalogTool[]> {

@@ -1,0 +1,1011 @@
+[
+  {
+    "category": "video",
+    "tools": [
+      {
+        "slug": "infinall-ai-video",
+        "name": "Infinall Ai Video",
+        "developer": "OriMind Pvt Ltd",
+        "url": "https://infinall.ai/",
+        "description": "Free tạo video với 4 model\nLtx 2.5 pro,Kling v3 pro,minimax h3 max,minimax h3 turbo",
+        "freeTier": "Không giới hạn",
+        "tags": [],
+        "pros": [
+          "Không giới hạn"
+        ],
+        "cons": [
+          "Web tạo dễ lỗi",
+          "Nên dùng máy tính để tạo video"
+        ],
+        "pricing": "free",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "seedance",
+        "name": "Seedance",
+        "developer": "ByteDance",
+        "url": "https://seedance3ai.ai/",
+        "description": "Model xịn nhất hiện tại,inbox chủ web để xin link tạo vì model này cần tổng hợp từ nhiều web",
+        "freeTier": "Có hạn mức",
+        "note": "Sử dụng tiết kiệm",
+        "tags": [],
+        "pros": [
+          "Video cho ra điện ảnh",
+          "Chất lượng tốt nhất"
+        ],
+        "cons": [
+          "Đắt",
+          "Khó tìm web(inbox chủ web qua zalo hoặc tiktok @nawyin25"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "vidogrid",
+        "name": "Vidogrid",
+        "developer": "AINNATE LIMITED",
+        "url": "https://vidogrid.ai/",
+        "description": "Tạo video ai nhiều model như\nGrok imagine 1.5,Grok imagine 1.5 lite,Muse và có thể là veo 3.1 fast",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "20 lượt free mỗi ngày cho grok",
+          "50 lượt free mỗi ngày cho muse"
+        ],
+        "cons": [
+          "Ít model để chọn"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "collart-ai",
+        "name": "Collart Ai",
+        "developer": "Chưa rõ",
+        "url": "https://collart.ai/invite?invite_code=AASB676K",
+        "description": "Tạo video free nhiều,nhiều model",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí 3 video mỗi ngày",
+          "Dễ kiếm credit",
+          "Có thể chuyển sang model ai khác"
+        ],
+        "cons": [
+          "Giá model khác khá cao",
+          "Quảng cáo nhiều"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "fal-ai",
+        "name": "Fal ai",
+        "developer": "Features & Labels, Inc.",
+        "url": "https://www.google.com/url?sa=i&source=web&rct=j&url=https://fal.ai/&ved=2ahUKEwiZmoCwg8SYAxU87DgGHaMgC-4Qy_kOegYIAggPEAA&opi=89978449&cd&psig=AOvVaw1vbT9Wgeu7DftDp-1eNMYJ&ust=1796826744762000",
+        "description": "Tạo video,tạo ảnh,code,...",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí,nhiều model và tính năng"
+        ],
+        "cons": [
+          "Giới hạn lượt tạo mỗi ngày(có thể tính theo 24 giờ)"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "google-flow",
+        "name": "Google Flow",
+        "developer": "Google",
+        "url": "https://flow.google.com/",
+        "description": "Công cụ làm phim AI của Google chạy Veo 3.1 và Gemini Omni: tạo clip 4–10 giây có âm thanh, lời thoại rồi ghép các cảnh thành phim ngắn.",
+        "freeTier": "50 điểm mỗi ngày cho mọi tài khoản Google — khoảng 5 clip Veo 3.1 Lite 720p.",
+        "note": "Cần từ 18 tuổi. Giờ cao điểm (khoảng 21h–24h giờ Việt Nam) tài khoản miễn phí có thể bị tạm khóa tạo video; video tạo tại Việt Nam tự động gắn hình mờ.",
+        "tags": [
+          "Văn bản thành video",
+          "Ảnh thành video",
+          "Có âm thanh"
+        ],
+        "pros": [
+          "Miễn phí 50 credit mỗi ngày",
+          "Clip có âm thanh, lời thoại",
+          "Chất lượng Veo 3.1,Omni flash 1.2 rất tốt"
+        ],
+        "cons": [
+          "Giờ cao điểm có thể bị chặn",
+          "Video ở Việt Nam có hình mờ",
+          "Clip chỉ 4–10 giây"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false,
+        "iconDomain": "labs.google"
+      },
+      {
+        "slug": "vivix-ai",
+        "name": "Vivix Ai",
+        "developer": "Vivix",
+        "url": "https://platform.vivix.ai/pricing",
+        "description": "Tạo video credit rẻ",
+        "freeTier": "Có hạn mức",
+        "note": "Lựa chọn thông số ai phù hợp,tránh phí credit,model tạo là vivix w1.2",
+        "tags": [],
+        "pros": [
+          "Cho credit nhiều",
+          "Phí credit rẻ,tạo được nhiều giây"
+        ],
+        "cons": [
+          "Credit có giới hạn",
+          "Chỉ có model vivix w1.2"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "pavo-ai",
+        "name": "Pavo Ai",
+        "developer": "SINGAPORE SAPIENS TECHNOLOGY PTE. LTD.",
+        "url": "https://app.pavoai.com/",
+        "description": "Tạo video ai,model agnes video 2.5 flash bản free",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí,tạo được video 12 giây"
+        ],
+        "cons": [
+          "Chỉ free model agnes video 2.5 flash",
+          "Có giới hạn lượt tạo(khá ít)"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "meta-ai-vibes",
+        "name": "Meta AI (Vibes)",
+        "developer": "Meta",
+        "url": "https://www.meta.ai",
+        "description": "Tạo video AI hoặc làm ảnh chuyển động ngay trong ứng dụng Meta AI, remix video trên bảng tin Vibes, thêm nhạc rồi chia sẻ lên Facebook, Instagram.",
+        "freeTier": "Miễn phí trong giới hạn sử dụng hằng ngày (Meta không công bố con số cụ thể).",
+        "tags": [
+          "Văn bản thành video",
+          "Ảnh thành video",
+          "Thêm nhạc"
+        ],
+        "pros": [
+          "Không cần thẻ, dùng ngay trong ứng dụng Meta",
+          "Remix và thêm nhạc nhanh",
+          "Chia sẻ thẳng lên Instagram, Facebook"
+        ],
+        "cons": [
+          "Không công bố hạn mức cụ thể",
+          "Chất lượng thay đổi theo khu vực",
+          "Phụ thuộc tài khoản mạng xã hội"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "kling-ai",
+        "name": "Kling AI",
+        "developer": "Kuaishou",
+        "url": "https://kling.ai",
+        "description": "Mô hình Kling 3.0 nổi tiếng với chuyển động chân thực, góc máy điện ảnh; tạo video từ ảnh và giữ nhân vật nhất quán qua nhiều cảnh.",
+        "freeTier": "Gói Basic 0đ dùng điểm tặng khi đăng ký và theo các đợt khuyến mãi, sự kiện (số lượng thay đổi theo thời điểm).",
+        "note": "Bản miễn phí tối đa 720p, có hình mờ và không được dùng thương mại.",
+        "tags": [
+          "Văn bản thành video",
+          "Ảnh thành video",
+          "Chất lượng điện ảnh"
+        ],
+        "pros": [
+          "Chuyển động và góc máy điện ảnh",
+          "Giữ nhân vật nhất quán",
+          "Nhiều mẫu đẹp cho mạng xã hội"
+        ],
+        "cons": [
+          "Không có credit miễn phí cố định hằng tháng",
+          "Tối đa 720p kèm hình mờ",
+          "Không dùng thương mại"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "pixverse",
+        "name": "PixVerse",
+        "developer": "PixVerse",
+        "url": "https://pixverse.ai",
+        "description": "Chuyên video ngắn kiểu mạng xã hội: hiệu ứng viral, phong cách anime, mẫu dựng sẵn — tạo từ văn bản hoặc ảnh chỉ với vài cú nhấp.",
+        "freeTier": "60 điểm khi đăng ký + 30 điểm làm mới mỗi ngày (tối đa 540p).",
+        "note": "Video miễn phí có hình mờ; nên tắt âm thanh hoặc hạ độ phân giải để đủ điểm tạo clip.",
+        "tags": [
+          "Hiệu ứng viral",
+          "Anime",
+          "Ảnh thành video"
+        ],
+        "pros": [
+          "Nhiều hiệu ứng viral có sẵn",
+          "Tạo video từ ảnh hoặc văn bản",
+          "30 credit miễn phí mỗi ngày"
+        ],
+        "cons": [
+          "Chỉ tối đa 540p ở gói miễn phí",
+          "Có hình mờ",
+          "Điểm mỗi clip khá cao"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "corbuscinema",
+        "name": "Corbuscinema",
+        "developer": "Chưa rõ",
+        "url": "https://app.corbuscinema.ai/?auth_error=expired",
+        "description": "Tạo video ai",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Nhiều credit",
+          "Có cho model"
+        ],
+        "cons": [
+          "Khá ít model credit thâpd"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "textideo",
+        "name": "Textideo",
+        "developer": "Chưa rõ",
+        "url": "https://textideo.com/",
+        "description": "Tạo video ai",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí credit",
+          "Nhiều model ai"
+        ],
+        "cons": [
+          "Ít credit"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "heygen",
+        "name": "HeyGen",
+        "developer": "HeyGen",
+        "url": "https://www.heygen.com",
+        "description": "Tạo video người dẫn ảo (avatar) đọc kịch bản, lồng tiếng và dịch video sang nhiều ngôn ngữ, có cả tiếng Việt — hợp làm video bán hàng, đào tạo.",
+        "freeTier": "3 video mỗi tháng, mỗi video dài tối đa 1 phút.",
+        "note": "Video miễn phí có hình mờ HeyGen.",
+        "tags": [
+          "Người dẫn ảo",
+          "Lồng tiếng",
+          "Hỗ trợ tiếng Việt"
+        ],
+        "pros": [
+          "Người dẫn ảo đọc kịch bản",
+          "Dịch và lồng tiếng nhiều ngôn ngữ",
+          "Có tiếng Việt"
+        ],
+        "cons": [
+          "Chỉ 3 video mỗi tháng",
+          "Mỗi video tối đa 1 phút",
+          "Có hình mờ HeyGen"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "vidu",
+        "name": "Vidu",
+        "developer": "Shengshu",
+        "url": "https://www.vidu.com/",
+        "description": "Tạo video từ văn bản, ảnh hoặc nhiều ảnh tham chiếu để giữ nhân vật và bối cảnh nhất quán — hợp làm hoạt hình, video kể chuyện.",
+        "freeTier": "Điểm dùng thử khi đăng ký + điểm thưởng khi đăng nhập mỗi ngày.",
+        "note": "Thường chỉ tạo được 1 video một tài khoản google",
+        "tags": [
+          "Ảnh tham chiếu",
+          "Hoạt hình",
+          "Ảnh thành video"
+        ],
+        "pros": [
+          "Giữ nhân vật qua nhiều ảnh tham chiếu",
+          "Hợp làm hoạt hình kể chuyện",
+          "Có thưởng điểm đăng nhập hằng ngày"
+        ],
+        "cons": [
+          "Tối đa 720p",
+          "Có hình mờ ở góc",
+          "Không được dùng thương mại",
+          "Thường chỉ tạo được 1 video một tài khoản google"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "pollo-ai",
+        "name": "Pollo ai",
+        "developer": "COCOSOFT TECHNOLOGY PTE. LTD.",
+        "url": "https://pollo.ai/app-install?code=z5Wb4c&coverNumber=Invitation_4",
+        "description": "Tạo video",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí credit mỗi ngày",
+          "Nhiều model ai"
+        ],
+        "cons": [
+          "Credit ít"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "phai-m1",
+        "name": "Phai-M1",
+        "developer": "Phancy",
+        "url": "https://phai.phanthy.com/console",
+        "description": "Tạo video",
+        "freeTier": "Chưa rõ",
+        "tags": [],
+        "pros": [
+          "Miễn phí",
+          "Có thể không giới hạn"
+        ],
+        "cons": [
+          "Dễ lỗi không tạo được video"
+        ],
+        "pricing": "free",
+        "noSignup": true,
+        "featured": false
+      },
+      {
+        "slug": "bytedance-seedance-1-0-pro",
+        "name": "ByteDance seedance 1.0 pro",
+        "developer": "ByteDance",
+        "url": "https://ai.byteplus.com/en/playground/model",
+        "description": "Tạo video từ seedance,chỉ free bản 1.0 pro",
+        "freeTier": "Có hạn mức 2 triệu credit",
+        "tags": [],
+        "pros": [
+          "2 triệu credit"
+        ],
+        "cons": [
+          "Model cũ",
+          "Có thể không tạo được âm thanh bản free",
+          "Giao diện khó dùng"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "muselab-ai",
+        "name": "Muselab Ai",
+        "developer": "Shotcut Video Workshop",
+        "url": "https://play.google.com/store/apps/details?id=ai.photo.generator.editor.fotos.ai.image.app.free",
+        "description": "Tạo video ai",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí mỗi ngày",
+          "Cho free nhiều credit"
+        ],
+        "cons": [
+          "Quảng cáo quá nhiều",
+          "Không có sự lựa chọn về model tạo video"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "lets-gen",
+        "name": "Lets Gen",
+        "developer": "Chưa rõ",
+        "url": "https://letsgen.app/studio/home",
+        "description": "Tạo video ai",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Free nhiều credit",
+          "Có model free không giới hạn"
+        ],
+        "cons": [
+          "Web dễ lỗi"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "muse-ai",
+        "name": "Muse ai",
+        "developer": "Meta",
+        "url": "https://muse.ai/",
+        "description": "Tạo video ai",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí rất nhiều token",
+          "Có thể tạo nhiều video cùng lúc"
+        ],
+        "cons": [
+          "Thường chỉ 1 video 10s",
+          "Khó đăng ký tài khoản(fake vpn)"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "viggle-ai",
+        "name": "Viggle ai",
+        "developer": "WarpEngine Canada Inc",
+        "url": "https://viggle.ai/",
+        "description": "Motion video",
+        "freeTier": "Có hạn mức",
+        "note": "App này chỉ có thay đổi người vào chuyển động",
+        "tags": [],
+        "pros": [
+          "Miễn phí hằng ngày"
+        ],
+        "cons": [
+          "Có hình mờ",
+          "Chỉ tạo được video dạng thay đổi người vào chuyển động(motion)"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "taaft",
+        "name": "taaft",
+        "developer": "Andrei Nedelcu",
+        "url": "https://theresanaiforthat.com/",
+        "description": "Tạo video ai",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí 100 video mỗi ngày",
+          "Nhiều tùy chọn về tính năng"
+        ],
+        "cons": [
+          "Không ghép được trẻ vị thành niên(như đăng thuận,thiên hoàng,...)"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "findfreeai",
+        "name": "Findfreeai",
+        "developer": "Chưa rõ",
+        "url": "https://www.findfreeai.com/tools/ai-text-to-video/",
+        "description": "Đa nằn",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí hằng ngày",
+          "Nhiều model và tính năng"
+        ],
+        "cons": [
+          "Khá ít credit"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "runninghub",
+        "name": "Runninghub",
+        "developer": "Haimayun",
+        "url": "https://www.runninghub.ai/runow/home?mode=video&model=grp_5947bf0b6892",
+        "description": "Tạo video ai nhiều model",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí 1 lượt tạo mỗi ngày",
+          "Nhiều model",
+          "Có cho credit"
+        ],
+        "cons": [
+          "Chỉ free 1 lần/ngày cho minimax h3",
+          "Cho ít credit(30 credit)"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "category": "code",
+    "tools": [
+      {
+        "slug": "infinall-ai",
+        "name": "Infinall Ai",
+        "developer": "OriMind Pvt Ltd",
+        "url": "https://infinall.ai/",
+        "description": "Tạo được hình ảnh,code,video,hình ảnh,mọi thứ không giới hạn",
+        "freeTier": "Nhiều model free không giới hạn",
+        "note": "App hơi lag,thường gặp lỗi",
+        "tags": [],
+        "pros": [
+          "Tạo không giới hạn",
+          "Nhiều model free",
+          "Tất cả trong 1"
+        ],
+        "cons": [
+          "App lag",
+          "Thường gặp lỗi"
+        ],
+        "pricing": "free",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "arena",
+        "name": "Arena",
+        "developer": "Arena (LMArena)",
+        "url": "https://arena.ai/",
+        "description": "Trò chuyện và so sánh trực tiếp câu trả lời của các mô hình AI hàng đầu — tiện để thử xem mô hình nào viết code, dựng web tốt nhất.",
+        "freeTier": "Miễn phí, mở trình duyệt là dùng được ngay.",
+        "note": "Tạo được hình ảnh,mọi thứ free\nTạo video giới hạn mỗi ngày",
+        "tags": [
+          "So sánh mô hình",
+          "Nhiều mô hình",
+          "Tạo web"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "free",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "qwen-ai",
+        "name": "Qwen ai",
+        "developer": "Alibaba",
+        "url": "https://play.google.com/store/apps/details?id=com.tongyi.intl",
+        "description": "Đa dạng",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí mỗi ngày",
+          "Model trả lời khá tốt"
+        ],
+        "cons": [
+          "Có giới hạn",
+          "Không thể bằng Claude fable 5.2 hay chatgpt 6.2 astra được"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "chatgpt-codex",
+        "name": "ChatGPT & Codex",
+        "developer": "OpenAI",
+        "url": "https://chatgpt.com",
+        "description": "Hỏi đáp, giải thích và sửa lỗi code cùng ChatGPT; Codex là tác tử lập trình làm việc trực tiếp trên dự án của bạn qua ứng dụng máy tính.",
+        "freeTier": "Gói Free dùng hằng ngày; Codex có trong gói Free (đang mở dần, giới hạn không công bố).",
+        "tags": [
+          "Chatbot",
+          "Agent",
+          "Giải thích code"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "claude",
+        "name": "Claude",
+        "developer": "Anthropic",
+        "url": "https://claude.ai",
+        "description": "Nổi tiếng viết code sạch và giải thích cặn kẽ; Artifacts cho xem trước trang web, ứng dụng nhỏ ngay trong khung chat, có chạy code.",
+        "freeTier": "Dùng mô hình Sonnet và Haiku; hạn mức làm mới mỗi 5 giờ và theo tuần.",
+        "note": "Claude Code (bản dòng lệnh) chỉ có ở gói trả phí.",
+        "tags": [
+          "Chatbot",
+          "Artifacts",
+          "Viết code sạch"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "deepseek",
+        "name": "DeepSeek",
+        "developer": "DeepSeek",
+        "url": "https://chat.deepseek.com",
+        "description": "Chatbot mạnh về lập luận, toán và lập trình; nhận được đoạn code, tài liệu rất dài (ngữ cảnh tới 1 triệu token), có chế độ DeepThink.",
+        "freeTier": "Miễn phí hoàn toàn — không có gói trả phí cho bản chat.",
+        "note": "Dữ liệu được lưu tại Trung Quốc và có thể dùng để huấn luyện; đừng dán thông tin nhạy cảm.",
+        "tags": [
+          "Chatbot",
+          "Lập luận",
+          "Ngữ cảnh dài"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "free",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "bolt-new",
+        "name": "Bolt.new",
+        "developer": "StackBlitz",
+        "url": "https://bolt.new",
+        "description": "Mô tả ý tưởng là có ngay web, app full-stack chạy trên trình duyệt: có cơ sở dữ liệu, đăng nhập, hosting và đồng bộ GitHub.",
+        "freeTier": "1 triệu token mỗi tháng (tối đa 300.000 token/ngày); đăng web công khai kèm huy hiệu Bolt.",
+        "tags": [
+          "Tạo ứng dụng",
+          "Full-stack",
+          "Hosting miễn phí"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "grok-build",
+        "name": "Grok Build (trước là Cursor)",
+        "developer": "SpaceX AI",
+        "url": "https://cursor.com",
+        "description": "Trình soạn thảo code AI nổi tiếng Cursor, đổi tên thành Grok Build từ 30/11/2026: trò chuyện với cả dự án, tác tử AI sửa nhiều file cùng lúc.",
+        "freeTier": "Gói Free có số lượt chat và agent giới hạn (không công bố con số).",
+        "tags": [
+          "Trình soạn thảo AI",
+          "Agent",
+          "Sửa nhiều file"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "opencode",
+        "name": "opencode",
+        "developer": "Cộng đồng mã nguồn mở",
+        "url": "https://opencode.ai",
+        "description": "Tác tử lập trình mã nguồn mở chạy trong terminal, kết nối được nhiều nhà cung cấp AI hoặc mô hình chạy ngay trên máy (Ollama).",
+        "freeTier": "Miễn phí; có mô hình Zen miễn phí trong thời gian giới hạn hoặc dùng mô hình chạy cục bộ.",
+        "tags": [
+          "Mã nguồn mở",
+          "Terminal",
+          "Mô hình cục bộ"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "open-source",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "gemini-code",
+        "name": "Gemini code",
+        "developer": "Google",
+        "url": "https://gemini.google.com/?hl=vi",
+        "description": "Đa năng",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Nhanh chóng",
+          "Tiện lợi",
+          "Trả lời ở mức bình thường-khá"
+        ],
+        "cons": [
+          "Giới hạn model",
+          "Prompt tạo không quá hay đối với bản free"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "category": "image",
+    "tools": [
+      {
+        "slug": "arena-ai-image",
+        "name": "Arena ai image",
+        "developer": "Arena Intelligence, Inc.",
+        "url": "https://arena.ai/",
+        "description": "Tạo ảnh,viết code,tạo web,video,...",
+        "freeTier": "Có giới hạn vài tính năng",
+        "tags": [],
+        "pros": [
+          "Miễn phí hằng ngày",
+          "Nhiều model xịn",
+          "Giao diện dễ dùng"
+        ],
+        "cons": [
+          "Chưa rõ"
+        ],
+        "pricing": "free",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "perchance",
+        "name": "Perchance AI",
+        "developer": "Perchance",
+        "url": "https://perchance.org/ai-text-to-image-generator",
+        "description": "Tạo ảnh ngay trên trình duyệt: không cần đăng ký, không giới hạn số lượng, không hình mờ — trang duy trì bằng quảng cáo.",
+        "freeTier": "Miễn phí hoàn toàn, không giới hạn số ảnh.",
+        "tags": [
+          "Không giới hạn",
+          "Không hình mờ",
+          "Nhanh gọn"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "free",
+        "noSignup": true,
+        "featured": true
+      },
+      {
+        "slug": "google-gemini",
+        "name": "Google Gemini (Nano Banana 2)",
+        "developer": "Google",
+        "url": "https://gemini.google.com",
+        "description": "Tạo và chỉnh sửa ảnh bằng lời nói tiếng Việt với Nano Banana 2: đổi phông nền, ghép ảnh, giữ khuôn mặt nhân vật nhất quán.",
+        "freeTier": "Hạn mức làm mới mỗi 5 giờ, có giới hạn theo tuần; ảnh tải về độ phân giải 1K.",
+        "note": "Ảnh ở gói miễn phí có hình mờ nhìn thấy được và dấu SynthID ẩn.",
+        "tags": [
+          "Chỉnh sửa ảnh",
+          "Giữ nhân vật",
+          "Ra lệnh tiếng Việt"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "chatgpt-images",
+        "name": "ChatGPT Images",
+        "developer": "OpenAI",
+        "url": "https://chatgpt.com",
+        "description": "ChatGPT Images 2.6 hiểu câu lệnh rất tốt, viết chữ trong ảnh chuẩn, sửa từng vùng chọn, tạo nền trong suốt và chỉnh ảnh qua nhiều lượt chat.",
+        "freeTier": "Có trong gói Free với giới hạn riêng cho việc tạo ảnh (không công bố số lượng).",
+        "tags": [
+          "Hiểu câu lệnh tốt",
+          "Sửa vùng chọn",
+          "Nền trong suốt"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "grok-imagine",
+        "name": "Grok Imagine",
+        "developer": "SpaceX AI",
+        "url": "https://grok.com/imagine",
+        "description": "Tạo ảnh nhanh với nhiều phong cách ngay trong Grok, dùng tiện trên cả web và điện thoại.",
+        "freeTier": "Tài khoản miễn phí tạo được số lượng ảnh giới hạn; tạo video cần gói Premium.",
+        "tags": [
+          "Tạo ảnh nhanh",
+          "Ứng dụng di động"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "hugging-face-spaces",
+        "name": "Hugging Face Spaces",
+        "developer": "Hugging Face",
+        "url": "https://huggingface.co/spaces",
+        "description": "Kho bản demo miễn phí của các mô hình mở như FLUX, Stable Diffusion 3.5, Qwen-Image; nhiều bản dùng ngay không cần tài khoản.",
+        "freeTier": "Miễn phí (có thể phải xếp hàng khi đông) hoặc tải mô hình về chạy trên máy.",
+        "tags": [
+          "Mã nguồn mở",
+          "FLUX",
+          "Stable Diffusion"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "open-source",
+        "noSignup": true,
+        "featured": false
+      }
+    ]
+  },
+  {
+    "category": "music",
+    "tools": [
+      {
+        "slug": "nang-cap-do-phan-giai-video-4k",
+        "name": "Nâng cấp độ phân giải video 4k",
+        "developer": "Chưa rõ",
+        "url": "https://colab.research.google.com/github/yukioisbrave-cpu/Crownscaler/blob/main/CrownScaler.py#scrollTo=3CKu1P_J-765",
+        "description": "Nâng cấp chất lượng video lên 4k",
+        "freeTier": "Không giới hạn",
+        "tags": [],
+        "pros": [
+          "Tạo tốt",
+          "Tăng độ phân giải thật"
+        ],
+        "cons": [
+          "Đôi lúc gặp lỗi"
+        ],
+        "pricing": "open-source",
+        "noSignup": true,
+        "featured": true
+      },
+      {
+        "slug": "xoa-logo-video-anh",
+        "name": "Xoá logo video,ảnh",
+        "developer": "WAPU HongKong Limited",
+        "url": "https://logoremover.ai/vi",
+        "description": "Công cụ hỗ trợ",
+        "freeTier": "Không giới hạn",
+        "tags": [],
+        "pros": [
+          "Không giới hạn",
+          "Xoá hình mờ ổn"
+        ],
+        "cons": [
+          "Kết quả render ra nhanh hoặc đôi lúc chậm,nên tải app để theo dõi tốt nhất"
+        ],
+        "pricing": "free",
+        "noSignup": true,
+        "featured": true
+      },
+      {
+        "slug": "ninja-vpn",
+        "name": "Ninja vpn",
+        "developer": "ONLYAPPS",
+        "url": "https://play.google.com/store/apps/details?id=app.ninjavpn.android",
+        "description": "Fake vpn mượt",
+        "freeTier": "Gần như không giới hạn",
+        "tags": [],
+        "pros": [
+          "Fake vpn mượt,ít lag"
+        ],
+        "cons": [
+          "Tốc độ mạng giảm khi bật vpn"
+        ],
+        "pricing": "free",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "everai",
+        "name": "Everai",
+        "developer": "Everai.vn",
+        "url": "https://www.everai.vn/text-to-speech",
+        "description": "Nhân bản giọng nói,tạo giọng nói từ văn bản,các tính năng về giọng",
+        "freeTier": "Có hạn mức credit",
+        "tags": [],
+        "pros": [
+          "Miễn phí mỗi ngày",
+          "Nhiều credit"
+        ],
+        "cons": [
+          "Hiện chưa thấy nhược điểm"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "suno",
+        "name": "Suno",
+        "developer": "Suno",
+        "url": "https://suno.com/",
+        "description": "Tạo bài hát hoàn chỉnh (nhạc, lời, giọng hát) chỉ từ một câu mô tả, hỗ trợ tiếng Việt và nhiều phong cách từ pop, rap đến lo-fi.",
+        "freeTier": "Gói miễn phí có số credit tạo nhạc mỗi ngày; mỗi credit thường cho một bài.",
+        "note": "Bài hát miễn phí chỉ dùng phi thương mại; muốn dùng thương mại cần gói trả phí.",
+        "tags": [
+          "Tạo bài hát",
+          "Có giọng hát",
+          "Tiếng Việt"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": true
+      },
+      {
+        "slug": "elevenlabs-music",
+        "name": "ElevenLabs Music",
+        "developer": "ElevenLabs",
+        "url": "https://elevenlabs.io/music",
+        "description": "Tạo nhạc và giọng hát AI cùng nền tảng lồng tiếng, chuyển văn bản thành giọng nói cho video và podcast.",
+        "freeTier": "Gói miễn phí có số ký tự/lượt tạo giới hạn mỗi tháng.",
+        "tags": [
+          "Giọng hát AI",
+          "Lồng tiếng",
+          "Podcast"
+        ],
+        "pros": [],
+        "cons": [],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "gemini",
+        "name": "Gemini",
+        "developer": "Google",
+        "url": "https://gemini.google.com/?pli=1",
+        "description": "Tạo nhạc,ảnh,văn bản,...",
+        "freeTier": "Miễn phí có giới hạn",
+        "tags": [],
+        "pros": [
+          "Miễn phí mỗi ngày",
+          "Nhập yêu cầu là tạo được,đơn giản,nhanh gọn"
+        ],
+        "cons": [
+          "Giới hạn lượt tạo theo ngày",
+          "Không có nhân bản giọng"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      },
+      {
+        "slug": "vbee-ai",
+        "name": "Vbee ai",
+        "developer": "Công ty Cổ phần Dịch vụ và Giải pháp Xử lý Dữ liệu VBEE",
+        "url": "https://vbee.vn/?srsltid=AY6E9634kMwQSSRpIBAwZoiX69_iwGcGKD1OWIX6hJsqR8mwaN_GubDe",
+        "description": "Tạo giọng nói có sẵn",
+        "freeTier": "Có hạn mức",
+        "tags": [],
+        "pros": [
+          "Miễn phí mỗi ngày",
+          "Nhiều giọng nổi"
+        ],
+        "cons": [
+          "Giới hạn thời lượng",
+          "Giới hạn credit"
+        ],
+        "pricing": "freemium",
+        "noSignup": false,
+        "featured": false
+      }
+    ]
+  }
+]

@@ -17,10 +17,6 @@ export function AuthForm({ mode, next }: Props) {
     event.preventDefault();
     setError("");
     const form = new FormData(event.currentTarget);
-    if (isRegister && form.get("password") !== form.get("confirm")) {
-      setError("Mật khẩu nhập lại không khớp.");
-      return;
-    }
     setLoading(true);
     const payload = isRegister
       ? { username: form.get("username"), email: form.get("email"), password: form.get("password") }
@@ -67,12 +63,6 @@ export function AuthForm({ mode, next }: Props) {
         Mật khẩu
         <input name="password" type="password" required minLength={6} maxLength={200} autoComplete={isRegister ? "new-password" : "current-password"} className={inputClass} />
       </label>
-      {isRegister && (
-        <label className="block text-sm font-medium text-zinc-300">
-          Nhập lại mật khẩu
-          <input name="confirm" type="password" required minLength={6} maxLength={200} autoComplete="new-password" className={inputClass} />
-        </label>
-      )}
 
       {error && (
         <p role="alert" className="rounded-lg border border-red-400/30 bg-red-500/10 px-3 py-2 text-sm text-red-200">
