@@ -1,0 +1,72 @@
+<!doctype html>
+<html lang="vi">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#07070c" />
+    <link rel="icon" href="/images/nawyin-avatar.svg" type="image/svg+xml" />
+    <title>Ngoại tuyến · AiNawyin</title>
+    <style>
+      :root {
+        color-scheme: dark;
+      }
+      body {
+        margin: 0;
+        min-height: 100dvh;
+        display: grid;
+        place-items: center;
+        padding: 24px;
+        box-sizing: border-box;
+        font-family: "Be Vietnam Pro", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+        background: radial-gradient(ellipse at top, rgba(139, 92, 246, 0.25), transparent 60%), #07070c;
+        color: #fafafa;
+      }
+      .card {
+        max-width: 380px;
+        text-align: center;
+      }
+      img {
+        width: 96px;
+        height: 96px;
+        border-radius: 50%;
+        box-shadow: 0 0 0 3px #07070c, 0 0 0 6px rgba(217, 70, 239, 0.6);
+      }
+      h1 {
+        margin: 20px 0 8px;
+        font-size: 22px;
+      }
+      p {
+        margin: 0 0 22px;
+        line-height: 1.6;
+        color: #a1a1aa;
+      }
+      button {
+        border: 0;
+        border-radius: 12px;
+        padding: 11px 20px;
+        font: inherit;
+        font-weight: 600;
+        cursor: pointer;
+        background: #fafafa;
+        color: #18181b;
+      }
+      small {
+        display: block;
+        margin-top: 28px;
+        color: #71717a;
+      }
+    </style>
+  </head>
+  <body>
+    <main class="card">
+      <img src="/images/nawyin-avatar.svg" alt="Ảnh đại diện của nawyin" />
+      <h1>Bạn đang ngoại tuyến</h1>
+      <p>
+        Không thể tải trang lúc này. Hãy kiểm tra kết nối mạng rồi thử lại — những trang đã mở trước đó vẫn có thể xem
+        khi có bộ nhớ đệm.
+      </p>
+      <button type="button" onclick="location.reload()">Thử lại</button>
+      <small>AiNawyin · Chủ sở hữu: nawyin</small>
+    </main>
+  </body>
+</html>
